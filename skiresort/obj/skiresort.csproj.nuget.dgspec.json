@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\marco\\OneDrive\\Dokumente\\3 locked in Klasse\\APR\\Skiresort ETM\\ski-resort\\skiresort\\skiresort.csproj": {}
+    "C:\\Users\\tkloc\\Documents\\01_schule\\3.Klasse\\APR\\github\\skiresort\\skiresort.csproj": {}
   },
   "projects": {
-    "C:\\Users\\marco\\OneDrive\\Dokumente\\3 locked in Klasse\\APR\\Skiresort ETM\\ski-resort\\skiresort\\skiresort.csproj": {
+    "C:\\Users\\tkloc\\Documents\\01_schule\\3.Klasse\\APR\\github\\skiresort\\skiresort.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\marco\\OneDrive\\Dokumente\\3 locked in Klasse\\APR\\Skiresort ETM\\ski-resort\\skiresort\\skiresort.csproj",
+        "projectUniqueName": "C:\\Users\\tkloc\\Documents\\01_schule\\3.Klasse\\APR\\github\\skiresort\\skiresort.csproj",
         "projectName": "skiresort",
-        "projectPath": "C:\\Users\\marco\\OneDrive\\Dokumente\\3 locked in Klasse\\APR\\Skiresort ETM\\ski-resort\\skiresort\\skiresort.csproj",
-        "packagesPath": "C:\\Users\\marco\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\marco\\OneDrive\\Dokumente\\3 locked in Klasse\\APR\\Skiresort ETM\\ski-resort\\skiresort\\obj\\",
+        "projectPath": "C:\\Users\\tkloc\\Documents\\01_schule\\3.Klasse\\APR\\github\\skiresort\\skiresort.csproj",
+        "packagesPath": "C:\\Users\\tkloc\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tkloc\\Documents\\01_schule\\3.Klasse\\APR\\github\\skiresort\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\marco\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\tkloc\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
