@@ -14,5 +14,6 @@ app.MapGet("/products", products.Get);
 app.MapPost("/products", products.Post);
 app.MapGet("/hotel", hotels.Get);
 app.MapPost("/hotel", hotels.Post);
+app.MapGet("/skikarte", Skikarte.Get);
 
 app.Run();
