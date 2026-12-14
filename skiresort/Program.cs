@@ -3,9 +3,7 @@ var app = builder.Build();
 var products = new CsvApi(
     Path.Combine(app.Environment.ContentRootPath, "Produkte.csv"),
     "name;kategorie;preis");
-var hotels = new CsvApi(
-    Path.Combine(app.Environment.ContentRootPath, "hotel.csv"),
-    "ort;preis;zimmer;tage");
+var hotels = new Hotel(app.Environment.ContentRootPath);
 
 Console.WriteLine("Booting SkiResort Software ...");
 

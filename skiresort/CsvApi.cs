@@ -1,6 +1,6 @@
 using System.Text.Json;
 
-public sealed class CsvApi
+public class CsvApi
 {
     private readonly string _csvPath;
     private readonly string[] _headers;
