@@ -1,3 +1,5 @@
+using System.Text.Json;
+
 public class CsvApi
 {
     private readonly string _csvPath;
@@ -30,6 +32,38 @@ public class CsvApi
             .ToList();
 
         return Results.Ok(records);
+    }
+
+    public IResult Post(JsonElement record)
+    {
+        if (record.ValueKind != JsonValueKind.Object)
+        {
+            return Results.BadRequest("Der Request muss ein JSON-Objekt enthalten.");
+        }
+
+        var values = new Dictionary<string, string>(StringComparer.Ordinal);
+        foreach (var header in _headers)
+        {
+            if (!record.TryGetProperty(header, out var value) ||
+                value.ValueKind != JsonValueKind.String ||
+                string.IsNullOrWhiteSpace(value.GetString()))
+            {
+                return Results.BadRequest($"Das Feld '{header}' muss ausgefüllt sein.");
+            }
+
+            var text = value.GetString()!.Trim();
+            if (text.Contains(';') || text.Contains('\r') || text.Contains('\n'))
+            {
+                return Results.BadRequest($"Das Feld '{header}' darf keine Semikolons oder Zeilenumbrüche enthalten.");
+            }
+
+            values.Add(header, text);
+        }
+
+        var csvLine = string.Join(";", _headers.Select(header => values[header]));
+        File.AppendAllText(_csvPath, csvLine + Environment.NewLine);
+
+        return Results.Json(values, statusCode: StatusCodes.Status201Created);
     }
 
     private Dictionary<string, string> ParseRecord(string line)
